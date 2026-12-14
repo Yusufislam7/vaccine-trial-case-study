@@ -1,0 +1,27 @@
+flowchart LR
+    subgraph Sites["Trial Sites (Multi-country)"]
+        A[eCRF / Lab / Adverse Events]
+    end
+
+    subgraph AWS["AWS Stack"]
+        B[S3 Raw Data Lake]
+        C[EMR - Spark Jobs]
+        D[Redshift - Analytics]
+    end
+    
+    subgraph GCP["GCP Comparison"]
+        E[BigQuery - Serverless]
+    end
+
+    subgraph Compliance["Compliance Layer"]
+        F[GDPR / UU PDP / HIPAA]
+    end
+
+    A --> B
+    B --> C
+    C --> D
+    B -.-> E
+    D --> G[Dashboards]
+    E --> G
+    F -.-> B
+    F -.-> D

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Cloud credentials — JANGAN commit!
+.env
+credentials*
+service-account*
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
