@@ -32,7 +32,7 @@
   ## Observasi Lab BigQuery
 
 - Query: Top 10 names di California (1910–2013)
-- Bytes processed: 24.38 MB
+- Bytes processed: 121.13 MB
 - Bytes billed: 10 MB (minimum)
 - Elapsed time: 0.7 sec
 - Cost: $0 (dalam free tier 1 TB/bulan)
